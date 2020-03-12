@@ -14,6 +14,14 @@ Here are the steps to implement the change stage local action using the DX API (
  This DP will use the content from the clipboardPage pyStageList created during the pre-activity of the flow action and copy the content into the DP - it will be used to render the dropdown
 ![image](https://user-images.githubusercontent.com/29442140/76324138-f78f6e00-62bb-11ea-927d-050fadb5be4c.png)
 
+the copyInto field value is 'Primary.pxResults(<APPEND>)'
+
+Do not forget the loop
+![image](https://user-images.githubusercontent.com/29442140/76537353-07da5100-6454-11ea-9a23-56007ead2c45.png)
+
+And to populate pages and classes before saving the activity
+![image](https://user-images.githubusercontent.com/29442140/76537451-2e988780-6454-11ea-977c-fe4ec5589d5f.png)
+
 3/ Copy the pyChangeStage flow action into your application main work class and replace the postActivity parameter ChangeToNextStage by the value "goto" since we are not implementing the first dropdown
 
 ![image](https://user-images.githubusercontent.com/29442140/76324312-358c9200-62bc-11ea-9767-b42bb8562ae2.png)
