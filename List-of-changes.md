@@ -1,0 +1,1 @@
+3/18/2021 - fix formatting for date, time, and datetime for both v1 and v2 - correctly set the input fields for these property type and renders the read-only format - note that all formatting are not supported in the ro format.
